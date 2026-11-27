@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>도레미체크 | 정책 및 이용 안내</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #3f51b5;
+      --primary-soft: #eef2ff;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      gap: 14px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: 0 8px 20px rgba(63, 81, 181, 0.08);
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: var(--primary);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">도레미체크 공식 안내</span>
+      <h1>도레미체크 정책 및 법적 고지</h1>
+      <p class="subtitle">학원 출결·일정·진도·수납 관리 앱 <strong>도레미체크</strong> (<code>com.doremicheck.attendance</code>)</p>
+    </header>
+
+    <main class="grid">
+      <a class="card" href="./privacy.html">
+        <h2>개인정보처리방침 &rarr;</h2>
+        <p>수집하는 개인정보 항목, 이용 목적, 보유 기간, Firebase·SMS 처리 위탁 및 개인정보 보호 문의처를 안내합니다.</p>
+      </a>
+
+      <a class="card" href="./account-deletion.html">
+        <h2>계정 삭제 및 데이터 파기 안내 &rarr;</h2>
+        <p>도레미체크 앱 내 즉시 계정 삭제 절차, 삭제·익명화되는 항목 및 보존 기준, 앱 미설치 시 삭제 요청 방법을 안내합니다.</p>
+      </a>
+
+      <a class="card" href="./terms.html">
+        <h2>서비스 이용약관 &rarr;</h2>
+        <p>도레미체크 회원가입, 역할별 권한, 서비스 제공 내용 및 이용자 의무 사항을 안내합니다.</p>
+      </a>
+    </main>
+
+    <footer>
+      <p>운영자: 더블와이 · 문의: <a href="mailto:doubley0007@gmail.com" style="color: inherit;">doubley0007@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
